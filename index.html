@@ -1,0 +1,26 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Snack Shop</title>
+    <link rel="stylesheet" href="code.css" />
+  </head>
+  <body>
+    <h1>Snack Shop</h1>
+
+    <button onclick="filterByCat('all')">All</button>
+    <button onclick="filterByCat('Salty')">Salty</button>
+    <button onclick="filterByCat('Sweet')">Sweet</button>
+    <button onclick="filterByCat('Drink')">Drink</button>
+
+    <div class="container"></div>
+
+    <div class="cart">
+      <h2>Shopping Cart</h2>
+      <div class="cart-items"></div>
+      <p>Total: $<span class="total">0.00</span></p>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
